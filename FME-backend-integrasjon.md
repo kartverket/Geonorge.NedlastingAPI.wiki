@@ -1,5 +1,5 @@
 
-Når en bestilling(https://nedlasting.geonorge.no/Help/Api/POST-api-order) gjøres i geonorge handlekurv så kan noen av disse sendes til FME for prosessering.
+Når en bestilling(https://nedlasting.geonorge.no/Help/Api/POST-api-order) gjøres i geonorge handlekurv så kan noen av disse sendes til FME for prosessering. I nedlasting.geonorge.no så blir en rekke filer ferdigprosseserte med jevne mellomrom og vil da ikke hentes via FME.
 
 Til FME sendes følgende parametre:
 * CLIPPERCOORDS
